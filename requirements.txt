@@ -1,0 +1,11 @@
+﻿Django>=5.2,<5.3
+djangorestframework
+djangorestframework-simplejwt
+django-cors-headers
+channels
+daphne
+python-dotenv
+redis
+psycopg[binary]
+
+Pillow
